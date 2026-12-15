@@ -32,9 +32,9 @@
     "openclaw": ">=2026.10.4"
   },
   "devDependencies": {
-    "@types/node": "24.19.4",
-    "openclaw": "2026.12.3",
-    "oxlint": "1.96.0",
+    "@types/node": "24.19.5",
+    "openclaw": "2026.12.10",
+    "oxlint": "1.97.0",
     "typescript": "7.0.2"
   },
   "openclaw": {
